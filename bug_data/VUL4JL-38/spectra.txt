@@ -1,0 +1,1 @@
+org.xwiki.crypto.script.RSACryptoScriptService#fun:90,1.0

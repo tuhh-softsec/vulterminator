@@ -1,0 +1,1 @@
+auth.sso.oidc.custom.CustomOidcAuthenticator#fun:148,1.0

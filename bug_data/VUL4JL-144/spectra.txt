@@ -1,0 +1,1 @@
+hudson.plugins.favorite.FavoritePlugin#fun:29,1.0

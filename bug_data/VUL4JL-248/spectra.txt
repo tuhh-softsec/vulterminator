@@ -1,0 +1,1 @@
+org.apache.ofbiz.solr.webapp.OFBizSolrContextFilter#fun:109,1.0

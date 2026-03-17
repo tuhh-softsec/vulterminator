@@ -1,0 +1,2 @@
+org.apache.cordova.CordovaWebViewImpl#fun:226,1.0
+org.apache.cordova.CordovaWebViewImpl#fun:231,1.0

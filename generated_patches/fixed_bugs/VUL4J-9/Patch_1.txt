@@ -1,0 +1,23 @@
+//**********************************************************
+org/apache/commons/configuration2/YAMLConfiguration.java ------ 68
+org/apache/commons/configuration2/YAMLConfiguration.java ------ 83
+org/apache/commons/configuration2/YAMLConfiguration.java ------ 120
+org/apache/commons/configuration2/YAMLConfiguration.java ------ 135
+//**********************************************************
+===Patch Diff===
+68c68
+<             final Yaml yaml = new Yaml();
+---
+>             final Yaml yaml = new Yaml(new org.yaml.snakeyaml.constructor.SafeConstructor());
+83c83
+<             final Yaml yaml = new Yaml(options);
+---
+>             final Yaml yaml = new Yaml(new org.yaml.snakeyaml.constructor.SafeConstructor(), new org.yaml.snakeyaml.representer.Representer(), new org.yaml.snakeyaml.DumperOptions(), options);
+120c120
+<             final Yaml yaml = new Yaml();
+---
+>             final Yaml yaml = new Yaml(new org.yaml.snakeyaml.constructor.SafeConstructor());
+135c135
+<             final Yaml yaml = new Yaml(options);
+---
+>             final Yaml yaml = new Yaml(new org.yaml.snakeyaml.constructor.SafeConstructor(), new org.yaml.snakeyaml.representer.Representer(), new org.yaml.snakeyaml.DumperOptions(), options);

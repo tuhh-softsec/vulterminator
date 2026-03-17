@@ -1,0 +1,1 @@
+hudson.Plugin#fun:229,1.0

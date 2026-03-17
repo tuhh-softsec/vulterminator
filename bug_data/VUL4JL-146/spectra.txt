@@ -1,0 +1,3 @@
+org.apache.struts2.views.freemarker.FreemarkerManager#fun:331,1.0
+org.apache.struts2.views.freemarker.FreemarkerManager#fun:345,1.0
+org.apache.struts2.views.freemarker.FreemarkerManager#fun:347,1.0

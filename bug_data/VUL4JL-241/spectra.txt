@@ -1,0 +1,2 @@
+org.opencastproject.ingest.impl.IngestServiceImpl#fun:1605,1.0
+org.opencastproject.ingest.impl.IngestServiceImpl#fun:1607,1.0

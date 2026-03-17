@@ -1,0 +1,11 @@
+//**********************************************************
+org/apache/commons/compress/archivers/zip/NioZipEncoding.java ------ 112
+//**********************************************************
+===Patch Diff===
+if (tmp == null) {
+break;
+}
+if (res.isOverflow()) {
+                int increment = estimateIncrementalEncodingSize(enc, cb.remaining());
+                out = ZipEncodingHelper.growBufferBy(out, increment);
+            }

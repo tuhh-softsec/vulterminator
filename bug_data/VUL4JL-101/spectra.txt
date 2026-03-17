@@ -1,0 +1,1 @@
+org.apache.karaf.webconsole.features.Activator#fun:45,1.0

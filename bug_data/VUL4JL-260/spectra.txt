@@ -1,0 +1,9 @@
+org.owasp.validator.html.Policy#fun:94,1.0
+org.owasp.validator.html.Policy#fun:95,1.0
+org.owasp.validator.html.Policy#fun:96,1.0
+org.owasp.validator.html.Policy#fun:591,1.0
+org.owasp.validator.html.Policy#fun:620,1.0
+org.owasp.validator.html.Policy#fun:637,1.0
+org.owasp.validator.html.Policy#fun:644,1.0
+org.owasp.validator.html.Policy#fun:645,1.0
+org.owasp.validator.html.Policy#fun:646,1.0

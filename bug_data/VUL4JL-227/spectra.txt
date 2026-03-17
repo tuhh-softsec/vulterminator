@@ -1,0 +1,2 @@
+com.cloudbees.jenkins.plugins.sshagent.SSHAgentStepExecution#fun:66,1.0
+com.cloudbees.jenkins.plugins.sshagent.exec.ExecRemoteAgent#fun:108,1.0

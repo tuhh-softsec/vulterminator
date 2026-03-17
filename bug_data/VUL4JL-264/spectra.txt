@@ -1,0 +1,2 @@
+me.chanjar.weixin.common.util.crypto.WxCryptUtil#fun:40,1.0
+com.github.binarywang.wxpay.bean.result.BaseWxPayResult#fun:194,1.0

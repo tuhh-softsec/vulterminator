@@ -1,0 +1,3 @@
+org.hibernate.validator.internal.constraintvalidators.hv.SafeHtmlValidator#fun:94,1.0
+org.hibernate.validator.internal.constraintvalidators.hv.SafeHtmlValidator#fun:95,1.0
+org.hibernate.validator.internal.constraintvalidators.hv.SafeHtmlValidator#fun:96,1.0

@@ -1,0 +1,1 @@
+org.apache.activemq.transport.https.Krb5AndCertsSslSocketConnector#fun:25,1.0

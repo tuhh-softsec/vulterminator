@@ -1,0 +1,3 @@
+hudson.plugins.pmd.parser.PmdParser#fun:51,1.0
+hudson.plugins.pmd.parser.PmdParser#fun:52,1.0
+hudson.plugins.pmd.parser.PmdParser#fun:53,1.0

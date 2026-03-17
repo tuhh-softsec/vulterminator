@@ -1,0 +1,5 @@
+org.apache.bcel.classfile.ConstantPool#fun:233,1.0
+org.apache.bcel.classfile.ConstantPool#fun:234,1.0
+org.apache.bcel.generic.ConstantPoolGen#fun:112,1.0
+org.apache.bcel.generic.ConstantPoolGen#fun:564,1.0
+org.apache.bcel.generic.ConstantPoolGen#fun:567,1.0

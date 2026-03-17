@@ -1,0 +1,4 @@
+org.apache.inlong.manager.pojo.user.UserRequest#fun:60,1.0
+org.apache.inlong.manager.pojo.user.UserRequest#fun:64,1.0
+org.apache.inlong.manager.pojo.user.UserRequest#fun:61,1.0
+org.apache.inlong.manager.pojo.user.UserRequest#fun:65,1.0

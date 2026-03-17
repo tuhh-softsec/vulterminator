@@ -1,0 +1,2 @@
+org.torpedoquery.jpa.internal.conditions.ConditionBuilder#fun:256,1.0
+org.torpedoquery.jpa.internal.conditions.ConditionBuilder#fun:258,1.0

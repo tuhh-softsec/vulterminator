@@ -1,0 +1,1 @@
+org.ofbiz.content.content.ContentWorker#fun:358,1.0

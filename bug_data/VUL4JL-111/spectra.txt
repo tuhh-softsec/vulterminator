@@ -1,0 +1,2 @@
+com.thoughtworks.xstream.XStream#fun:645,1.0
+com.thoughtworks.xstream.XStream#fun:650,1.0

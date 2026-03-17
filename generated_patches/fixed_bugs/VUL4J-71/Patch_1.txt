@@ -1,0 +1,5 @@
+//**********************************************************
+org/springframework/util/MimeTypeUtils.java ------ 49
+//**********************************************************
+===Patch Diff===
+private static final Random RND = new java.security.SecureRandom();

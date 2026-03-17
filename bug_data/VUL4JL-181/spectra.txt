@@ -1,0 +1,1 @@
+org.apache.inlong.manager.pojo.node.mysql.MySQLDataNodeDTO#fun:80,1.0

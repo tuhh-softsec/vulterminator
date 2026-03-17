@@ -1,0 +1,2 @@
+org.apache.cordova.CordovaBridge#fun:101,1.0
+org.apache.cordova.CordovaBridge#fun:102,1.0

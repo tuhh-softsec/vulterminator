@@ -1,0 +1,3 @@
+io.undertow.protocols.http2.HpackEncoder#fun:242,1.0
+io.undertow.protocols.http2.Http2Channel#fun:578,1.0
+io.undertow.protocols.http2.Http2Channel#fun:541,1.0

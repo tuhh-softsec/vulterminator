@@ -1,0 +1,1 @@
+com.webauthn4j.springframework.security.WebAuthnAuthenticationProvider#fun:139,1.0

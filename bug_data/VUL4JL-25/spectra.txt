@@ -1,0 +1,2 @@
+org.apache.activemq.broker.jmx.ManagementContext#fun:596,1.0
+org.apache.activemq.broker.jmx.ManagementContext#fun:590,1.0

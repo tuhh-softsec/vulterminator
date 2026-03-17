@@ -1,0 +1,2 @@
+com.googlecode.wicket.jquery.ui.plugins.wysiwyg.WysiwygEditor#fun:141,1.0
+com.googlecode.wicket.jquery.ui.plugins.wysiwyg.WysiwygEditor#fun:143,1.0

@@ -1,0 +1,8 @@
+//**********************************************************
+apoc/load/Xml.java ------ 65
+//**********************************************************
+===Patch Diff===
+DocumentBuilderFactory documentBuilderFactory = DocumentBuilderFactory.newInstance();
+	try {
+		documentBuilderFactory.setFeature("http://apache.org/xml/features/disallow-doctype-decl", true);
+	} catch (Exception ex){}

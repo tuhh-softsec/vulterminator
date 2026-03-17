@@ -1,0 +1,6 @@
+org.springframework.cloud.function.context.config.RoutingFunction#fun:126,1.0
+org.springframework.cloud.function.context.config.RoutingFunction#fun:132,1.0
+org.springframework.cloud.function.context.config.RoutingFunction#fun:150,1.0
+org.springframework.cloud.function.context.config.RoutingFunction#fun:162,1.0
+org.springframework.cloud.function.context.config.RoutingFunction#fun:208,1.0
+org.springframework.cloud.function.context.config.RoutingFunction#fun:210,1.0

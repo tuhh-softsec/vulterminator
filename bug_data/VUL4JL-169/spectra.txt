@@ -1,0 +1,2 @@
+io.netty.handler.codec.http2.DefaultHttp2ConnectionDecoder#fun:397,1.0
+io.netty.handler.codec.http2.DefaultHttp2ConnectionDecoder#fun:356,1.0

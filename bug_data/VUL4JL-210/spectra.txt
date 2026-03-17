@@ -1,0 +1,2 @@
+org.apache.ambari.server.state.alert.MetricSource#fun:188,1.0
+org.apache.ambari.server.state.alert.MetricSource#fun:189,1.0

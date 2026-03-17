@@ -1,0 +1,5 @@
+//**********************************************************
+net/bull/javamelody/HtmlSessionInformationsReport.java ------ 162
+//**********************************************************
+===Patch Diff===
+write(HtmlAbstractReport.htmlEncode(remoteAddr));

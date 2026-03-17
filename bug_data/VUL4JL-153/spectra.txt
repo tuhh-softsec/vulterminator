@@ -1,0 +1,3 @@
+io.vertx.ext.web.handler.impl.CSRFHandlerImpl#fun:171,1.0
+io.vertx.ext.web.handler.impl.CSRFHandlerImpl#fun:109,1.0
+io.vertx.ext.web.handler.impl.CSRFHandlerImpl#fun:111,1.0

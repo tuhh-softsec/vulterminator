@@ -1,0 +1,2 @@
+io.github.karlatemp.unsafeaccessor.Root#fun:160,1.0
+io.github.karlatemp.unsafeaccessor.UnsafeAccess#fun:20,1.0

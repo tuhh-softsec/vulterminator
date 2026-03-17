@@ -1,0 +1,331 @@
+<mask0>break
+<mask0>getBytes
+<mask0>beanContext == null<mask1>ORDER
+<mask0>StringUtils.isEmpty(password)<mask1>""
+<mask0>StringHelper.isNullOrEmpty(text.toString())<mask1>null
+<mask0>System.arraycopy(data, 0, keys, 32, 32)
+<mask0>!response.isSuccess()<mask1>ExchangeException
+<mask0>results = String.valueOf(value).split(",")
+<mask0>obj == null<mask1>false
+<mask0>"c".equals(valueType)<mask1>String.valueOf(Integer.parseInt(str))
+<mask0>!active<mask1>IllegalStateException
+<mask0>!enableSanitizer<mask1>value
+<mask0>Booleans.isExplicitTrue(value)<mask1>
+<mask0>size > maxSize<mask1>MalformedStreamException
+<mask0>paddingLength == decrypted.length<mask1>new byte[0]
+<mask0>break
+<mask0>!seal(TransactionState.CLOSED)<mask1>
+<mask0>t == cause
+<mask0>inputPrincs == null<mask1>NullPointerException
+<mask0>boundary == null<mask1>IllegalArgumentException
+<mask0>this.currentUnderlyingStream == null<mask1>-1
+<mask0>reqToChangePwdInDays > 0<mask1>"requirePasswordChange"
+<mask0>StringEscapeUtils.escapeJava
+<mask0>ServletFileUpload.isMultipartContent(request)<mask1>Response.status(Response.Status.BAD_REQUEST).build()
+<mask0>data != null && data.length > 0<mask1>(TbLwM2MSecurityInfo) serializer.asObject(data)
+<mask0>val result = aesCipher.doFinal(value)
+<mask0>"l".equals(valueType)<mask1>String.valueOf(Long.parseLong(str))
+<mask0>I18N.urlEncode
+<mask0>System.getSecurityManager() != null<mask1>null
+<mask0>serverBuilder.addService(serviceDefinition)
+<mask0>key != null && key.length() > 0<mask1>ApiException
+<mask0>size(r) != that.size(r) || pos(r) != that.pos(r)<mask1>false
+<mask0>parent.folder(name).exists()<mask1>UncheckedIOException
+<mask0>getCategory() == null<mask1>RuntimeException
+<mask0>String userName = req.getUserPrincipal().getName()
+<mask0>"f".equals(valueType)<mask1>String.valueOf(Float.parseFloat(str))
+<mask0>null == key<mask1>InvalidKeyException
+<mask0>!ticket.startsWith(ticketInUrl)<mask1>new ConsoleAccessAuthenticationAnswer(cmd, false)
+<mask0>action.with(selection.get().getSecurity())
+<mask0>resource instanceof Binary<mask1>FHIRPersistenceInterceptorException
+<mask0>queryClone.setBoost(1)
+<mask0>EncryptionService.ALGORITHM.equalsIgnoreCase(key)<mask1>IllegalArgumentException
+<mask0>uploadImage == null<mask1>new ResponseEntity<>(HttpStatus.BAD_REQUEST)
+<mask0>o instanceof WildcardPermission<mask1>parts.equals(wp.parts)
+<mask0>System.getSecurityManager() != null<mask1>null
+<mask0>break
+<mask0>isin == null<mask1>null
+<mask0>equalsSlot != -1<mask1>cookie.substring(equalsSlot + 1)
+<mask0>RequestUtil.filter
+<mask0>!postFilter<mask1>dms
+<mask0>break
+<mask0>rolesChecked.get() != null<mask1>
+<mask0>object == null<mask1>null
+<mask0>!Character.isDigit(var.charAt(i))
+<mask0>HtmlUtil.escape
+<mask0>preference.getKey().equals(KEY_SECURITY_PATCH)<mask1>true
+<mask0>sfs != null<mask1>FSParseException
+<mask0>StringEscapeUtils.escapeXml11
+<mask0>identityKey == null<mask1>null
+<mask0>alg instanceof JWEAlgorithm<mask1>AssertionError
+<mask0>requiredRoles != null
+<mask0>locator != null<mask1>new LocatorTextEncryptor(locator)
+<mask0>userValue != null<mask1>Pattern.compile(userValue)
+<mask0>ctxt.getIgnoreAnnotations()<mask1>
+<mask0>element == this<mask1>IllegalAddException
+<mask0>variant = Integer.valueOf(m.group(3))
+<mask0>(outOff + 2 * blockSize + 2) > out.length<mask1>DataLengthException
+<mask0>FormattedText.processFormattedText
+<mask0>count >= getDatabaseLockAcquisitionNumRetries()<mask1>RuntimeException
+<mask0>isNewAttackButton<mask1>Optional.of(-1)
+<mask0>docArArrayOfDocs == null<mask1>true
+<mask0>n != null && name.equals(n.getName())<mask1>n
+<mask0>this.volumeMounts = ArrayUtils.clone(volumeMounts)
+<mask0>System.getSecurityManager() == null<mask1>BusException
+<mask0>!FIPS.isCompatible()<mask1>GeneralSecurityException
+<mask0>name.endsWith("class")<mask1>false
+<mask0>return Paths.get(url.toURI())
+<mask0>jsonObjectResponse.status() != 200<mask1>OAuth2Exception
+<mask0>caret == null<mask1>
+<mask0>!(o instanceof WeakIdentityHashMap)<mask1>false
+<mask0>t.a == t.b<mask1>RuntimeException
+<mask0>p.nextToken() == JsonToken.START_ARRAY<mask1>(short) handleNestedArrayForSingle(p, ctxt)
+<mask0>session.cache().isReadOnly()<mask1>AccessDeniedException
+<mask0>!ac.get(val - offset)
+<mask0>getProperties().stream
+<mask0>data.getSecurityDomainPassword() == null<mask1>BadRequestException
+<mask0>break
+<mask0>return inAuth.get()
+<mask0>!grades.get(i).equals(gradeCopy.get(i))
+<mask0>entryName.endsWith(sigType)<mask1>true
+<mask0>!securityContext.isBrokerContext()<mask1>SecurityException
+<mask0>vm.getState() == State.Stopped<mask1>InvalidParameterValueException
+<mask0>!getBaseMsg().getResponseHeader().isText()<mask1>
+<mask0>cryptopiaTradePair == null<mask1>RuntimeException
+<mask0>FormattedText.processFormattedText
+<mask0>matcher.matches()<mask1>true
+<mask0>object == null<mask1>IllegalArgumentException
+<mask0>!biometricHelper.initEncryptData()<mask1>
+<mask0>System.getSecurityManager() == null<mask1>Thread.currentThread().getContextClassLoader()
+<mask0>altSecFactory != null<mask1>altSecFactory.getClientRequestInterceptor(codec)
+<mask0>Util.isAbsoluteUri(targetUrl)<mask1>"."
+<mask0>split.length == 2<mask1>Stream.empty()
+<mask0>theModel.put("serverId", sanitizeInput(serverId))
+<mask0>reader.swallow(prefix.length())
+<mask0>equals<mask1>
+<mask0>null != overflowBuffer<mask1>length
+<mask0>request.getHttpURI().setPath(uri)
+<mask0>CmsEncoder.escapeXml
+<mask0>parameters.put("vei", versionEndIncluding)
+<mask0>break
+<mask0>where instanceof OrExpression<mask1>fullMatch(orExpression.getLeftExpression()) || fullMatch(orExpression.getRightExpression())
+<mask0>StringTools.escapeXML
+<mask0>t instanceof AccountTransaction<mask1>UnsupportedOperationException
+<mask0>break
+<mask0>message != null<mask1>(PingCommand)s_gson.fromJson(jsonReader, clz)
+<mask0>sslImplementationLocal == null<mask1>impl
+<mask0>addresses.isEmpty()<mask1>CodedException
+<mask0>p instanceof GroupData<mask1>new SecurityContext(group.getId())
+<mask0>int blockSize = cipher.getBlockSize()
+<mask0>orderByRequest.contains(str)<mask1>""
+<mask0>incomingRunAsIdentity.remove()
+<mask0>ctx.ANY() != null<mask1>base
+<mask0>I18N.urlEncode
+<mask0>eai == null<mask1>NullPointerException
+<mask0>true<mask1>
+<mask0>user == null<mask1>new ArrayList<>()
+<mask0>jvmName.startsWith("j9")<mask1>false
+<mask0>this.properties = ArrayUtils.clone(properties)
+<mask0>setString
+<mask0>parameters.put("vse", versionStartExcluding)
+<mask0>this.supportsCredentials && this.anyOriginAllowed<mask1>ServletException
+<mask0>archetypeSecurityPolicy != null<mask1>securityPolicyType
+<mask0>O instanceof Ability<mask1>false
+<mask0>event == null<mask1>false
+<mask0>sslParameters.setCipherSuites(cipherSuites)
+<mask0>kwAlg == KeyWrapAlgorithm.AES_KEY_WRAP_PAD_KWP<mask1>new WrappingParams( SymmetricKey.AES, KeyGenAlgorithm.AES, 128, rsaKeyWrapAlg, EncryptionAlgorithm.AES_128_KEY_WRAP_KWP, kwAlg, ivps, ivps)
+<mask0>request.setHttpURI(httpURI)
+<mask0>StringUtils.isEmpty(identifier)<mask1>false
+<mask0>controller != null<mask1>controller.getService().getValue()
+<mask0>TrustedCallersCache.addElement(caller)
+<mask0>position == null<mask1>IllegalArgumentException
+<mask0>id != null<mask1>true
+<mask0>user == null<mask1>null
+<mask0>!tmp.renameTo(_passwordFile)<mask1>IOException
+<mask0>affected !=null && affected
+<mask0>null == response<mask1>IOException
+<mask0>outputSize <= cipherBuffer.remaining()<mask1>0
+<mask0>test.jvmArgs("-Djava.security.manager=allow")
+<mask0>t == cause
+<mask0>LOGGER.info("Find by John is {}", p.get())
+<mask0>!seekToNextRow()
+<mask0>serializationOptions.add(SERIALIZE_INSTANCE_NAME)
+<mask0>parts.length != ID_SEGMENTS<mask1>
+<mask0>impl == null<mask1>IllegalStateException
+<mask0>!securityContextAccessor.isUser()<mask1>AccessDeniedException
+<mask0>break
+<mask0>ndx < 0<mask1>AuthzDBException
+<mask0>tagCompound == null<mask1>-1
+<mask0>type.binary()<mask1>array
+<mask0>token.isEOF()<mask1>EOFException
+<mask0>port22Found && port443Found<mask1>
+<mask0>defaultKeyBind != null<mask1>new OcspResponseInformation(ocspResponse, maxAge, null)
+<mask0>chunkBuffer.getByte(i) != expectedPaddingByte<mask1>UaException
+<mask0>cmd.add("--tls-enable-hostname-verification")
+<mask0>errorMessage.contains("CorruptFrameDataError")<mask1>IllegalStateException
+<mask0>registeredService == null && service == null<mask1>false
+<mask0>inOff + blockSize > in.length<mask1>DataLengthException
+<mask0>w.write(e.getLocalizedMessage())
+<mask0>background.setSymbolType(symbol)
+<mask0>!key.attributes().enabled()<mask1>IllegalArgumentException
+<mask0>mBluetoothAdapter == null<mask1>
+<mask0>repository != null<mask1>repository.login(null, rcb.getWorkspaceName())
+<mask0>EncryptionLevel.EXP56 == export<mask1>"RC2_CBC_56"
+<mask0>KvUtils.validate
+<mask0>Util.SDK_INT >= 23<mask1>true
+<mask0>!jsonpAllowed<mask1>
+<mask0>!hopefullyAnArray.isArray()<mask1>RE
+<mask0>key[i] != (byte) 0<mask1>false
+<mask0>filter.setEnabledCipherSuites(sslCiphers)
+<mask0>DataHelper.stripHTML
+<mask0>inventory.getLocation() != null<mask1>
+<mask0>whiteList.length > 0<mask1>true
+<mask0>attr.setNodeValue
+<mask0>Text.encodeIllegalHTMLCharacters
+<mask0>x instanceof OncRpcException<mask1>IOException
+<mask0>existing == null<mask1>null
+<mask0>break
+<mask0>out.length < (outOff + extra)<mask1>DataLengthException
+<mask0>StringEscapeUtils.escapeJava
+<mask0>file.createNewFile()<mask1>file
+<mask0>frozenSecurityIndex.indexExists() == false<mask1>
+<mask0>appendRow(r, row, true)
+<mask0>other.selector != null<mask1>false
+<mask0>pstmt.setString(1, detail)
+<mask0>escapeText
+<mask0>Text.encodeIllegalHTMLCharacters
+<mask0>inputStream != null<mask1>inputSource
+<mask0>!encryptor.isInitialized()<mask1>IllegalStateException
+<mask0>o == this<mask1>true
+<mask0>SecurityConfiguration.enabled<mask1>true
+<mask0>Cookies.getCookie
+<mask0>sanitize
+<mask0>Text.encodeIllegalHTMLCharacters
+<mask0>throw (IOException)new IOException().initCause(e)
+<mask0>p == PKCS7PADDING<mask1>PKCS5PADDING
+<mask0>final ItemStack input = stack.copy()
+<mask0>startNode == null || endNode == null<mask1>null
+<mask0>escapeText
+<mask0>outboundDone
+<mask0>Object key = getAccountCacheKey(principals)
+<mask0>index = Math.abs(index)
+<mask0>curiosFortuneBonus > 0<mask1>generatedLoot
+<mask0>role.equals(name) || ("ROLE_" + role).equals(name)<mask1>true
+<mask0>fileToCheck.length() > 4096<mask1>false
+<mask0>String[] values = signer.split(",")
+<mask0>realm.setIni(ini)
+<mask0>UtilValidate.isNotEmpty(passwordHistories)<mask1>"requirePasswordChange"
+<mask0>found
+<mask0>protection != null<mask1>
+<mask0>value == null<mask1>
+<mask0>StringEscapeUtils.escapeXml11
+<mask0>break
+<mask0>httpxeAddressNoSecurity
+<mask0>isProviderInstalled<mask1>provider
+<mask0>rootFiles == null<mask1>new File[0]
+<mask0>!children.containsKey(elements[0])<mask1>Optional.empty()
+<mask0>trim
+<mask0>break
+<mask0>return Pair.of(fileNameAndExtension, "")
+<mask0>!checkStaticMethodAccess(member, memberModifiers)<mask1>false
+<mask0>state == TransactionState.CLOSED<mask1>
+<mask0>userProperties.load(fileInput)
+<mask0>HtmlUtil.escape
+<mask0>layoutTurnout2 != null
+<mask0>policyEditorWindowQuit(this)
+<mask0>session.setAlgo(keyWithParams.getAlgorithm())
+<mask0>topping.get().setCake(cake)
+<mask0>!success<mask1>
+<mask0>LDAPUtil.escape
+<mask0>break
+<mask0>return isAlreadyInserted(key, entry, null)
+<mask0>isStaticInitializer() && __t.equals("()V")<mask1>CIException
+<mask0>destInfo.setTimeout(1)
+<mask0>encrCert != null<mask1>encrCert
+<mask0>d > 0<mask1>1
+<mask0>path.startsWith(HTTP)<mask1>new URL(path)
+<mask0>actions.add(WSConstants.ST_SIGNED)
+<mask0>rsGroupInfo == null<mask1>ConstraintException
+<mask0>bytesWritten == buf.length<mask1>buf
+<mask0>m_recursion<mask1>
+<mask0>!isValid(content, token, allowed)<mask1>false
+<mask0>this.session = decorate(session)
+<mask0>workingCopy = deepCopy(frame)
+<mask0>storeType.equalsIgnoreCase("pkcs11")<mask1>IllegalArgumentException
+<mask0>return makeForkJoinPool(/*globbingThreads=*/ 100)
+<mask0>username.isJsonNull()<mask1>APIImportExportException
+<mask0>BwcXPackUser.is(user)<mask1>
+<mask0>sslSocket.setNeedClientAuth(true)
+<mask0>break
+<mask0>break
+<mask0>fileName == null<mask1>false
+<mask0>break
+<mask0>_uploadDirectory.startsWith("/")<mask1>InvalidMessageCacheException
+<mask0>other.get(key) == null<mask1>false
+<mask0>Entities.escape
+<mask0>StringEscapeUtils.escapeHtml4
+<mask0>return ExceptionHelper.unwrapException(t)
+<mask0>shareId != null<mask1>s.getOwner().getId()
+<mask0>double coef = (sign * Math.sqrt(sq))
+<mask0>auditTrails.add(indexAuditTrail)
+<mask0>imageSrc != null<mask1>
+<mask0>break
+<mask0>recordCipher == null<mask1>WorkflowExecutionException
+<mask0>org.owasp.encoder.Encode.forJavaScriptBlock
+<mask0>return Mono.error(exception)
+<mask0>(double)state.getBlockHardness(world, pos)!=0.0D<mask1>true
+<mask0>clazz == null<mask1>
+<mask0>count == -1
+<mask0>break
+<mask0>!changesMade<mask1>JOptionPane.CANCEL_OPTION
+<mask0>setBackFunctionality(true)
+<mask0>applicationContext == null<mask1>IllegalStateException
+<mask0>other.value != null<mask1>false
+<mask0>BigInteger k = DSA.generateK(g, r)
+<mask0>principal instanceof VeriniceUserDetails<mask1>details.getUsername()
+<mask0>toCharArray
+<mask0>break
+<mask0>!resolvedPath.startsWith(targetDir)<mask1>RuntimeException
+<mask0>snapshot.addAll(patchOperations)
+<mask0>ze instanceof JarFileEntry<mask1>((JarFileEntry)ze).reifiedEntry()
+<mask0>!found<mask1>false
+<mask0>ac instanceof AnnotatedParameter<mask1>JsonIgnoreProperties.Value.empty()
+<mask0>t.a == t.c<mask1>RuntimeException
+<mask0>String.format
+<mask0>"d".equals(valueType)<mask1>IllegalArgumentException
+<mask0>this.cache.remove(encodeTicketId(ticketId))
+<mask0>topping.isPresent()<mask1>CakeBakingException
+<mask0>StringUtils.defaultString
+<mask0>byte[] inputBytes = pass.getBytes("UTF-8")
+<mask0>StringEscapeUtils.escapeHtml
+<mask0>item == null || item.getType() == Material.AIR<mask1>false
+<mask0>!decryptionResult.getProblems().isEmpty()<mask1>IllegalStateException
+<mask0>!entityContext.isCreatePermitted()<mask1>AccessDeniedException
+<mask0>c == '\r'
+<mask0>!emptyFooterKeyId<mask1>ParquetCryptoRuntimeException
+<mask0>ps.setString(1, APIUtil.encryptToken(consumerKey))
+<mask0>alg instanceof JWSAlgorithm<mask1>AssertionError
+<mask0>properties.addAction(WSSConstants.SIGNATURE)
+<mask0>spec.principal
+<mask0>findnext1(p, next_t) == curr<mask1>RuntimeException
+<mask0>!updatedContactOptional.isPresent()<mask1>FormException
+<mask0>break
+<mask0>!(getActivity() instanceof ChooseLockPattern)<mask1>SecurityException
+<mask0>String s = suggestion.toString()
+<mask0>res == null<mask1>IllegalStateException
+<mask0>logger.info("Created JT token.")
+<mask0>len > 0<mask1>0
+<mask0>setDefaultStrength(AttackStrength.MEDIUM)
+<mask0>Text.encodeIllegalHTMLCharacters
+<mask0>true<mask1>Error
+<mask0>EMPTY_MODIFIER.equals(modifier)<mask1>true
+<mask0>this.lastChanged = new Date(lastChanged.getTime())
+<mask0>path.startsWith("classpath:")<mask1>ServletHelpers.class.getClassLoader().getResourceAsStream(classPathLocation)
+<mask0>entry.getValue
+<mask0>!KillBillShiroModule.isRBACEnabled()<mask1>
+<mask0>min == index
+<mask0>alg instanceof JWSAlgorithm<mask1>SignedJWT.parse(s)
+<mask0>inOff + blockSize > in.length<mask1>DataLengthException
+<mask0>"Y".equals(runAsSystemUser)<mask1>"error"
+<mask0>super.write(encryptedChunk.array())
+<mask0>!rateControlOnEvent(frame)<mask1>connectionFailure(buffer, ErrorCode.ENHANCE_YOUR_CALM_ERROR.code, "invalid_continuation_frame_rate")

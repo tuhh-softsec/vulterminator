@@ -1,0 +1,10 @@
+//**********************************************************
+bundles/extensions/xss/src/main/java/org/apache/sling/xss/impl/XSSAPIImpl.java ------ 65
+//**********************************************************
+===Patch Diff===
+factory = SAXParserFactory.newInstance();
+	try {
+		factory.setFeature("http://apache.org/xml/features/nonvalidating/load-external-dtd", false);
+		factory.setFeature("http://xml.org/sax/features/external-parameter-entities", false);
+		factory.setFeature("http://xml.org/sax/features/external-general-entities", false);
+	} catch (Exception ex){}

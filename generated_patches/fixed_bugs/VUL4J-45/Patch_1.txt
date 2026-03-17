@@ -1,0 +1,10 @@
+//**********************************************************
+org/esigate/xml/XsltRenderer.java ------ 57
+//**********************************************************
+===Patch Diff===
+private static final TransformerFactory TRANSFORMER_FACTORY = TransformerFactory.newInstance();
+	static {
+		try {
+			TRANSFORMER_FACTORY.setFeature("http://javax.xml.XMLConstants/feature/secure-processing", true);
+		} catch (Exception ex){}
+	}

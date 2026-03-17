@@ -1,0 +1,13 @@
+//**********************************************************
+org/cloudfoundry/identity/uaa/authentication/UaaAuthenticationDetails.java ------ 116
+//**********************************************************
+===Patch Diff===
+116,121c116
+<         if (sessionId != null) {
+<             if (sb.length() > 0) {
+<                 sb.append(", ");
+<             }
+<             sb.append("sessionId=").append(sessionId);
+<         }
+---
+>

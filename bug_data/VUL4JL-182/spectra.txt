@@ -1,0 +1,4 @@
+org.apache.openmeetings.installation.ImportInitvalues#fun:254,1.0
+org.apache.openmeetings.installation.ImportInitvalues#fun:256,1.0
+org.apache.openmeetings.installation.ImportInitvalues#fun:258,1.0
+org.apache.openmeetings.installation.ImportInitvalues#fun:259,1.0

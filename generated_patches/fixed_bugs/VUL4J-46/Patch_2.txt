@@ -1,0 +1,8 @@
+//**********************************************************
+com/fasterxml/jackson/dataformat/xml/XmlFactory.java ------ 113
+//**********************************************************
+===Patch Diff===
+xmlIn = XMLInputFactory.newInstance();
+	try {
+		xmlIn.setProperty("javax.xml.stream.isSupportingExternalEntities", false);
+	} catch (Exception ex){}

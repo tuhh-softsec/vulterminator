@@ -1,0 +1,8 @@
+//**********************************************************
+org/codehaus/plexus/archiver/AbstractUnArchiver.java ------ 309
+//**********************************************************
+===Patch Diff===
+final File f = FileUtils.resolveFile( dir, entryName );
+	if (!f.toPath().normalize().startsWith(dir.toPath().normalize())) {
+	    throw new IOException("Path traversal prevented");
+	}

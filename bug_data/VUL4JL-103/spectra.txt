@@ -1,0 +1,2 @@
+org.apache.thrift.transport.TSaslTransport#fun:290,1.0
+org.apache.thrift.transport.TSaslTransport#fun:298,1.0

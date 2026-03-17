@@ -1,0 +1,2 @@
+org.xnio.StreamConnection#fun:89,1.0
+org.xnio.StreamConnection#fun:97,1.0

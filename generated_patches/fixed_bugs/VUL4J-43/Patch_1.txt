@@ -1,0 +1,8 @@
+//**********************************************************
+org/eclipse/rdf4j/common/io/ZipUtil.java ------ 93
+//**********************************************************
+===Patch Diff===
+File outFile = new File(destDir, entry.getName());
+	if (!outFile.toPath().normalize().startsWith(destDir.toPath().normalize())) {
+	    throw new IOException("Path traversal prevented");
+	}

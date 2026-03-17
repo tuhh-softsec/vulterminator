@@ -1,0 +1,1 @@
+com.xpn.xwiki.internal.mandatory.XWikiCommentsDocumentInitializer#fun:90,1.0

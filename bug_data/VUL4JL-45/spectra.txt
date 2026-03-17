@@ -1,0 +1,2 @@
+com.fit2cloud.provider.impl.huawei.api.HuaweiSyncCloudApi#fun:703,1.0
+com.fit2cloud.provider.impl.huawei.api.HuaweiSyncCloudApi#fun:702,1.0

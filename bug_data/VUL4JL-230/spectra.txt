@@ -1,0 +1,2 @@
+org.apache.karaf.config.command.InstallCommand#fun:49,1.0
+org.apache.karaf.config.core.impl.ConfigMBeanImpl#fun:89,1.0

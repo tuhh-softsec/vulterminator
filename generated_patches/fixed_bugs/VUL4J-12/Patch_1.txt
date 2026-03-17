@@ -1,0 +1,9 @@
+//**********************************************************
+org/apache/commons/imaging/formats/jpeg/decoder/JpegDecoder.java ------ 403
+//**********************************************************
+===Patch Diff===
+while (v < vt) {
+            vt = (-1 << t) + 1;
+            v += vt;
+        break;
+	}

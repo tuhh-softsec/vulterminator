@@ -1,0 +1,2 @@
+org.jboss.security.negotiation.AdvancedLdapLoginModule#fun:911,1.0
+org.jboss.security.negotiation.AdvancedLdapLoginModule#fun:914,1.0

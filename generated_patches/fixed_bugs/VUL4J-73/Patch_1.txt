@@ -1,0 +1,8 @@
+//**********************************************************
+org/springframework/security/authentication/encoding/PlaintextPasswordEncoder.java ------ 54
+//**********************************************************
+===Patch Diff===
+String pass1 = encPass + "";
+    if (encPass == null) {
+        return false;
+    }

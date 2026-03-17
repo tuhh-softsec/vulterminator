@@ -1,0 +1,3 @@
+org.hyperledger.besu.evm.operation.SarOperation#fun:47,1.0
+org.hyperledger.besu.evm.operation.ShlOperation#fun:43,1.0
+org.hyperledger.besu.evm.operation.ShrOperation#fun:43,1.0

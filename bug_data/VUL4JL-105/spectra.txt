@@ -1,0 +1,1 @@
+org.apache.cxf.fediz.core.util.DOMUtils#fun:68,1.0

@@ -1,0 +1,8 @@
+//**********************************************************
+hudson/tasks/junit/SuiteResult.java ------ 164
+//**********************************************************
+===Patch Diff===
+SAXReader saxReader = new SAXReader();
+	try {
+		saxReader.setFeature("http://apache.org/xml/features/disallow-doctype-decl", true);
+	} catch (Exception ex){}

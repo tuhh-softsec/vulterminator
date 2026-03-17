@@ -1,0 +1,8 @@
+//**********************************************************
+org/hibernate/validator/internal/constraintvalidators/hv/SafeHtmlValidator.java ------ 94
+//**********************************************************
+===Patch Diff===
+if (fragment == null) {
+return document;
+}
+Iterator<Element> nodes = fragment.children().iterator();

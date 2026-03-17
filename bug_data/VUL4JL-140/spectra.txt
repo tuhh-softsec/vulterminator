@@ -1,0 +1,2 @@
+org.richfaces.webapp.PushHandlerFilter#fun:81,1.0
+org.richfaces.webapp.PushHandlerFilter#fun:104,1.0

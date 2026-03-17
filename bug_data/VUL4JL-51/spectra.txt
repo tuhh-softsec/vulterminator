@@ -1,0 +1,2 @@
+org.apache.openmeetings.web.pages.auth.ForgetPasswordDialog#fun:244,1.0
+org.apache.openmeetings.web.pages.auth.ForgetPasswordDialog#fun:242,1.0

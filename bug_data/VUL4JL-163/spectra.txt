@@ -1,0 +1,4 @@
+org.jboss.as.domain.controller.operations.DomainServerLifecycleHandlers#fun:516,1.0
+org.jboss.as.domain.controller.operations.DomainServerLifecycleHandlers#fun:554,1.0
+org.jboss.as.host.controller.operations.ServerProcessHandlers#fun:52,1.0
+org.jboss.as.host.controller.operations.ServerStopHandler#fun:74,1.0

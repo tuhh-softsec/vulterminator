@@ -1,0 +1,33 @@
+//**********************************************************
+org/apache/tika/parser/iptc/IptcAnpaParser.java ------ 466
+org/apache/tika/parser/iptc/IptcAnpaParser.java ------ 511
+org/apache/tika/parser/iptc/IptcAnpaParser.java ------ 578
+org/apache/tika/parser/iptc/IptcAnpaParser.java ------ 677
+org/apache/tika/parser/iptc/IptcAnpaParser.java ------ 716
+org/apache/tika/parser/iptc/IptcAnpaParser.java ------ 723
+//**********************************************************
+===Patch Diff===
+466c466
+<                   if (read > value.length) { break; }  // shouldn't ever hit this, but save a NPE
+---
+>                   break;  // shouldn't ever hit this, but save a NPE
+511c511
+<                   if (read > value.length) { break; }  // shouldn't ever hit this, but save a NPE
+---
+>                   break;  // shouldn't ever hit this, but save a NPE
+578c578
+<                   if (read > value.length) { break; }  // shouldn't ever hit this, but save a NPE
+---
+>                   break;  // shouldn't ever hit this, but save a NPE
+677c677
+<                   if (read > value.length) { break; }  // shouldn't ever hit this, but save a NPE
+---
+>                   break;  // shouldn't ever hit this, but save a NPE
+716c716
+<             if (read > value.length) { break; }  // shouldn't ever hit this, but save a NPE
+---
+>             break;  // shouldn't ever hit this, but save a NPE
+723c723
+<             if (read > value.length) { break; }  // shouldn't ever hit this, but save a NPE
+---
+>             break;  // shouldn't ever hit this, but save a NPE

@@ -1,0 +1,1 @@
+hudson.plugins.ec2.ssh.EC2UnixLauncher#fun:325,1.0

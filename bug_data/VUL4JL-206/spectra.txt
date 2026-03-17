@@ -1,0 +1,3 @@
+pt.webdetails.cpf.packager.DependenciesPackage#fun:279,1.0
+pt.webdetails.cpf.packager.DependenciesPackage#fun:291,1.0
+pt.webdetails.cpf.packager.DependenciesPackage#fun:315,1.0

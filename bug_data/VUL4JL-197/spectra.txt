@@ -1,0 +1,5 @@
+org.cloudfoundry.identity.uaa.account.event.PasswordChangeEventPublisher#fun:99,1.0
+org.cloudfoundry.identity.uaa.authentication.manager.LoginAuthenticationManager#fun:149,1.0
+org.cloudfoundry.identity.uaa.authentication.manager.LoginAuthenticationManager#fun:153,1.0
+org.cloudfoundry.identity.uaa.provider.saml.LoginSamlAuthenticationProvider#fun:419,1.0
+org.cloudfoundry.identity.uaa.provider.saml.LoginSamlAuthenticationProvider#fun:423,1.0

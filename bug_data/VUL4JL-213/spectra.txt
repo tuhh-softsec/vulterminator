@@ -1,0 +1,4 @@
+org.graylog2.rest.resources.system.debug.bundle.SupportBundleService#fun:516,1.0
+org.graylog2.rest.resources.system.debug.bundle.SupportBundleService#fun:503,1.0
+org.graylog2.rest.resources.system.debug.bundle.SupportBundleService#fun:515,1.0
+org.graylog2.rest.resources.system.debug.bundle.SupportBundleService#fun:522,1.0

@@ -1,0 +1,2 @@
+com.sun.faces.application.applicationimpl.InstanceFactory#fun:291,1.0
+com.sun.faces.application.resource.ResourceManager#fun:568,1.0

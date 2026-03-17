@@ -1,0 +1,2 @@
+org.apache.wiki.parser.JSPWikiMarkupParser#fun:1318,1.0
+org.apache.wiki.parser.JSPWikiMarkupParser#fun:2079,1.0

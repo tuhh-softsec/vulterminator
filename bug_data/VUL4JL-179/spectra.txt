@@ -1,0 +1,2 @@
+org.apache.fineract.infrastructure.core.data.PaginationParameters#fun:50,1.0
+org.apache.fineract.infrastructure.core.data.PaginationParameters#fun:51,1.0

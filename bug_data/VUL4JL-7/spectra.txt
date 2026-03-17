@@ -1,0 +1,1 @@
+org.apache.cxf.ws.security.wss4j.policyhandlers.SymmetricBindingHandler#fun:255,1.0

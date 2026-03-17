@@ -1,0 +1,1 @@
+hudson.plugins.git.GitTagAction#fun:153,1.0

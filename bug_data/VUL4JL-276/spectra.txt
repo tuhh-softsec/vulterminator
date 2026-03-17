@@ -1,0 +1,3 @@
+com.chaitin.xray.form.LookupConfigForm#fun:60,1.0
+com.chaitin.xray.form.MainForm#fun:227,1.0
+com.chaitin.xray.form.MainForm#fun:687,1.0

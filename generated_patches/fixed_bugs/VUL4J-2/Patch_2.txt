@@ -1,0 +1,8 @@
+//**********************************************************
+org/apache/batik/dom/util/SAXDocumentFactory.java ------ 401
+//**********************************************************
+===Patch Diff===
+saxFactory = SAXParserFactory.newInstance();
+	try {
+		saxFactory.setFeature("http://apache.org/xml/features/nonvalidating/load-external-dtd", false);
+	} catch (Exception ex){}

@@ -1,0 +1,2 @@
+org.dspace.app.webui.servlet.InternalErrorServlet#fun:48,1.0
+org.dspace.app.webui.servlet.InternalErrorServlet#fun:56,1.0

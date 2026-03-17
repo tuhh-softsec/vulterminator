@@ -1,0 +1,2 @@
+org.postgresql.jdbc.PgResultSet#fun:1421,1.0
+org.postgresql.jdbc.PgResultSet#fun:1431,1.0

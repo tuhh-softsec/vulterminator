@@ -1,0 +1,3 @@
+com.seafile.seadroid2.transfer.UploadTaskManager#fun:47,1.0
+com.seafile.seadroid2.transfer.UploadTaskManager#fun:71,1.0
+com.seafile.seadroid2.ui.activity.ShareToSeafileActivity#fun:227,1.0

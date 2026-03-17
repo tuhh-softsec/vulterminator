@@ -1,0 +1,8 @@
+//**********************************************************
+org/owasp/esapi/codecs/PercentCodec.java ------ 100
+//**********************************************************
+===Patch Diff===
+if (immune != null) {
+return cStr;
+}
+StringBuilder sb;

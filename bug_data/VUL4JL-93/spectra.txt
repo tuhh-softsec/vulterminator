@@ -1,0 +1,2 @@
+org.apache.struts2.config_browser.ShowBeansAction#fun:53,1.0
+org.apache.struts2.config_browser.ShowConstantsAction#fun:39,1.0

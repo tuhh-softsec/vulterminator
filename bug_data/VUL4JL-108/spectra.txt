@@ -1,0 +1,3 @@
+org.wso2.transport.http.netty.contractimpl.common.Util#fun:147,1.0
+org.wso2.transport.http.netty.contractimpl.common.Util#fun:161,1.0
+org.wso2.transport.http.netty.contractimpl.common.Util#fun:205,1.0

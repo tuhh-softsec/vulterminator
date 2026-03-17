@@ -1,0 +1,10 @@
+//**********************************************************
+org/apache/commons/compress/archivers/zip/X0017_StrongEncryptionHeader.java ------ 313
+//**********************************************************
+===Patch Diff===
+for (int i = 0; i < this.rcount; i++) {
+                for (int j = 0; j < this.hashSize; j++) {
+                    //  ZipUtil.signedByteToUnsignedInt(data[offset + 16 + (i * this.hashSize) + j]));
+                }
+            break;
+	}

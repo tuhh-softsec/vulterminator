@@ -1,0 +1,4 @@
+com.linecorp.centraldogma.server.internal.storage.repository.git.GitRepository#fun:538,1.0
+com.linecorp.centraldogma.server.internal.storage.repository.git.GitRepository#fun:620,1.0
+com.linecorp.centraldogma.server.internal.storage.repository.git.GitRepository#fun:952,1.0
+com.linecorp.centraldogma.server.internal.storage.repository.git.GitRepository#fun:1456,1.0

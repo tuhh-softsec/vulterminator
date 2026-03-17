@@ -1,0 +1,1 @@
+io.whitesource.cure.FileSecurityUtils#fun:25,1.0

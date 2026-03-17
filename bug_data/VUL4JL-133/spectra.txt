@@ -1,0 +1,1 @@
+org.apache.iotdb.web.grafana.interceptor.LoginInterceptor#fun:52,1.0

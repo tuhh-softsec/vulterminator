@@ -1,0 +1,2 @@
+org.wildfly.security.mechanism.scram.ScramServer#fun:329,1.0
+org.wildfly.security.mechanism.scram.ScramServer#fun:432,1.0

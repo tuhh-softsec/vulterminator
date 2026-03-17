@@ -1,0 +1,2 @@
+io.vertx.ext.web.impl.Utils#fun:76,1.0
+io.vertx.ext.web.impl.Utils#fun:80,1.0

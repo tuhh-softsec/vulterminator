@@ -1,0 +1,2 @@
+com.openkm.extractor.OpenOfficeTextExtractor#fun:68,1.0
+com.openkm.extractor.XMLTextExtractor#fun:81,1.0

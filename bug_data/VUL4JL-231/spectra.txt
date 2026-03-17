@@ -1,0 +1,1 @@
+com.dynatrace.jenkins.dashboard.TAGlobalConfiguration#fun:190,1.0

@@ -1,0 +1,1 @@
+org.keycloak.authentication.authenticators.x509.ValidateX509CertificateUsername#fun:76,1.0

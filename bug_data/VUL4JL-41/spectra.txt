@@ -1,0 +1,1 @@
+cloudsync.connector.LocalFilesystemConnector#fun:513,1.0

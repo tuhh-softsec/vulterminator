@@ -1,0 +1,2 @@
+org.owasp.validator.html.scan.AntiSamyDOMScanner#fun:410,1.0
+org.owasp.validator.html.scan.AntiSamyDOMScanner#fun:440,1.0

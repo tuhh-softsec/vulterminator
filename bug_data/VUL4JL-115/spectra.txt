@@ -1,0 +1,2 @@
+com.graphhopper.navigation.NavigateResource#fun:193,1.0
+com.graphhopper.navigation.NavigateResource#fun:194,1.0

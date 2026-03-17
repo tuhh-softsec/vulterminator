@@ -1,0 +1,1 @@
+org.apache.cxf.transport.servlet.servicelist.FormattedServiceListWriter#fun:45,1.0

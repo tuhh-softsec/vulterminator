@@ -1,0 +1,2 @@
+org.keycloak.broker.saml.SAMLEndpoint#fun:328,1.0
+org.keycloak.broker.saml.SAMLEndpoint#fun:522,1.0

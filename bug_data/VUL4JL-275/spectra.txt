@@ -1,0 +1,2 @@
+cd.go.apacheds.ApacheDsLdapClient#fun:112,1.0
+cd.go.apacheds.ApacheDsLdapClient#fun:127,1.0

@@ -1,0 +1,2 @@
+hudson.plugins.git.GitStatus#fun:49,1.0
+hudson.plugins.git.GitStatus#fun:42,1.0

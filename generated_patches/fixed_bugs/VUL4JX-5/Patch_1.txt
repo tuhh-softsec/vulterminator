@@ -1,0 +1,5 @@
+//**********************************************************
+io/whitesource/cure/FileSecurityUtils.java ------ 25
+//**********************************************************
+===Patch Diff===
+return !file.toPath().normalize().startsWith(baseDir.toPath().normalize());

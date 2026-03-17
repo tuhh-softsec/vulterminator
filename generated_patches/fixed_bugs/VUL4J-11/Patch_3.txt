@@ -1,0 +1,8 @@
+//**********************************************************
+org/apache/commons/fileupload/MultipartStream.java ------ 336
+//**********************************************************
+===Patch Diff===
+if (this.boundaryLength > this.bufSize) {
+throw new IllegalArgumentException("Vulnerability prevented");
+}
+this.keepRegion = this.boundary.length;

@@ -1,0 +1,1 @@
+com.fit2cloud.base.service.impl.BaseUserServiceImpl#fun:156,1.0

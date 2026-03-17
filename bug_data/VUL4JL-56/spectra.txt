@@ -1,0 +1,2 @@
+hudson.ProxyConfiguration#fun:369,1.0
+hudson.ProxyConfiguration#fun:344,1.0

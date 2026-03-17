@@ -1,0 +1,1 @@
+com.cloudbees.jenkins.plugins.kubernetes_credentials_provider.KubernetesCredentialProvider#fun:216,1.0

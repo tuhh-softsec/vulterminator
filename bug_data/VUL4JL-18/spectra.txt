@@ -1,0 +1,1 @@
+io.undertow.server.protocol.framed.AbstractFramedStreamSourceChannel#fun:288,1.0

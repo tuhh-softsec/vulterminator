@@ -1,0 +1,5 @@
+//**********************************************************
+org/apache/struts2/util/TokenHelper.java ------ 54
+//**********************************************************
+===Patch Diff===
+private static final Random RANDOM = new java.security.SecureRandom();

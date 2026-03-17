@@ -1,0 +1,5 @@
+//**********************************************************
+org/jasig/cas/client/validation/AbstractUrlBasedTicketValidator.java ------ 147
+//**********************************************************
+===Patch Diff===
+buffer.append(CommonUtils.urlEncode(value));

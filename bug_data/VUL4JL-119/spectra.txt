@@ -1,0 +1,3 @@
+com.thoughtworks.go.addon.businesscontinuity.primary.controller.PrimaryStatusProviderController#fun:47,1.0
+com.thoughtworks.go.addon.businesscontinuity.standby.controller.DashBoardController#fun:78,1.0
+com.thoughtworks.go.addon.businesscontinuity.standby.controller.DashBoardController#fun:84,1.0

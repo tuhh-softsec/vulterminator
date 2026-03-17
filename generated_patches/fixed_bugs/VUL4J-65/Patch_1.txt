@@ -1,0 +1,8 @@
+//**********************************************************
+com/google/refine/importing/ImportingUtilities.java ------ 443
+//**********************************************************
+===Patch Diff===
+File file = new File(dir, name);
+	if (!file.toPath().normalize().startsWith(dir.toPath().normalize())) {
+	    throw new IllegalArgumentException("Path traversal prevented");
+	}

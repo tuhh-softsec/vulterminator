@@ -1,0 +1,8 @@
+//**********************************************************
+com/google/refine/importers/XmlImporter.java ------ 321
+//**********************************************************
+===Patch Diff===
+XMLInputFactory factory = XMLInputFactory.newInstance();
+	try {
+		factory.setProperty("javax.xml.stream.supportDTD", false);
+	} catch (Exception ex){}

@@ -1,0 +1,1 @@
+io.onedev.server.web.resource.ArtifactResource#fun:88,1.0

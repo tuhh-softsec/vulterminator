@@ -1,0 +1,13 @@
+//**********************************************************
+io/swagger/parser/util/DeserializationUtils.java ------ 60
+io/swagger/parser/util/DeserializationUtils.java ------ 65
+//**********************************************************
+===Patch Diff===
+60c60
+<         org.yaml.snakeyaml.Yaml yaml = new org.yaml.snakeyaml.Yaml();
+---
+>         org.yaml.snakeyaml.Yaml yaml = new org.yaml.snakeyaml.Yaml(new org.yaml.snakeyaml.constructor.SafeConstructor());
+65c65
+<         org.yaml.snakeyaml.Yaml yaml = new org.yaml.snakeyaml.Yaml();
+---
+>         org.yaml.snakeyaml.Yaml yaml = new org.yaml.snakeyaml.Yaml(new org.yaml.snakeyaml.constructor.SafeConstructor());

@@ -1,0 +1,3 @@
+com.sun.faces.application.resource.ClasspathResourceHelper#fun:358,1.0
+com.sun.faces.application.resource.ResourceManager#fun:354,1.0
+com.sun.faces.application.resource.WebappResourceHelper#fun:318,1.0

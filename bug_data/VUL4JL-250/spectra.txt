@@ -1,0 +1,2 @@
+hudson.PluginManager#fun:1472,1.0
+hudson.PluginManager#fun:1489,1.0

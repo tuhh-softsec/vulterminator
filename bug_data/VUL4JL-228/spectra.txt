@@ -1,0 +1,2 @@
+org.csanchez.jenkins.plugins.kubernetes.KubernetesCloud#fun:599,1.0
+org.csanchez.jenkins.plugins.kubernetes.KubernetesCloud#fun:622,1.0

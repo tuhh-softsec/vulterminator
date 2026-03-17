@@ -1,0 +1,8 @@
+//**********************************************************
+org/apache/camel/converter/jaxp/XmlConverter.java ------ 593
+//**********************************************************
+===Patch Diff===
+sfactory = SAXParserFactory.newInstance();
+	try {
+		sfactory.setFeature("http://xml.org/sax/features/external-general-entities", false);
+	} catch (Exception ex){}

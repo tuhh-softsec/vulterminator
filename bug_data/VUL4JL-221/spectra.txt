@@ -1,0 +1,3 @@
+org.apache.cxf.rs.security.jose.jwe.AesCbcHmacJweDecryption#fun:59,1.0
+org.apache.cxf.rs.security.jose.jws.HmacJwsSignatureVerifier#fun:56,1.0
+org.apache.cxf.rs.security.oauth2.tokens.hawk.AbstractHawkAccessTokenValidator#fun:81,1.0

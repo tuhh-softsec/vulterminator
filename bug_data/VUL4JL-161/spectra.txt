@@ -1,0 +1,4 @@
+org.apache.wiki.Release#fun:75,1.0
+org.apache.wiki.plugin.ReferredPagesPlugin#fun:137,1.0
+org.apache.wiki.plugin.ReferredPagesPlugin#fun:138,1.0
+org.apache.wiki.plugin.ReferredPagesPlugin#fun:235,1.0

@@ -1,0 +1,1 @@
+com.rtds.svc.CaptureTypeService#fun:60,1.0

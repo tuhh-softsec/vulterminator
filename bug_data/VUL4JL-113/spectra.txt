@@ -1,0 +1,2 @@
+io.onedev.server.model.support.inputspec.textinput.TextInput#fun:25,1.0
+io.onedev.server.model.support.inputspec.InputSpec#fun:108,1.0

@@ -1,0 +1,2 @@
+io.pivotal.spring.cloud.IssuerCheckConfiguration#fun:16,1.0
+io.pivotal.spring.cloud.SsoServiceCredentialsListener#fun:38,1.0

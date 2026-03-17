@@ -1,0 +1,2 @@
+android.accounts.GrantCredentialsPermissionActivity#fun:49,1.0
+android.accounts.GrantCredentialsPermissionActivity#fun:50,1.0

@@ -1,0 +1,2 @@
+org.cloudfoundry.identity.uaa.login.SessionController#fun:25,1.0
+org.cloudfoundry.identity.uaa.login.SessionController#fun:26,1.0
